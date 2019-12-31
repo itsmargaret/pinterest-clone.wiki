@@ -1,0 +1,54 @@
+#users 
+
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| -----:|
+| `id`     | integer | not null, primary key |
+| `email` | string     |  not null, indexed, unique |
+| `password_digest` | string | not null |
+| `session_token` | string | not null, indexed, unique |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+#boards
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| -----:|
+| `id`     | integer | not null, primary key |
+| `title`      | string      |   not null |
+| `secret` | boolean     |  not null |
+| `user_id` | integer     |  not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* `user_id` references `users`
+
+#pins
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| -----:|
+| `id`     | integer | not null, primary key |
+| `title`      | string      |   not null |
+| `url` | string      |  not null |
+| `image_url` | string      |   not null |
+| `description` | text      |    |
+| `user_id` | integer      |  not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* `user_id` references `users`
+
+#follows
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| -----:|
+| `id`     | integer | not null, primary key |
+| `follower_id`      | integer     |  not null, indexed, foreign key |
+| `followed_id` | integer     |  not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* `follower_id` references `users`
+* `followed_id` references `users`
+
+#pinnings 
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| -----:|
+| `id`     | integer | not null, primary key |
+| `pin_id`      | integer      |   not null, indexed, foreign key |
+| `user_id` | integer     |  not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
