@@ -1,4 +1,4 @@
-#users 
+# users 
 
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
@@ -9,7 +9,8 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-#boards
+# boards
+
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`     | integer | not null, primary key |
@@ -20,7 +21,8 @@
 | `updated_at` | datetime | not null |
 * `user_id` references `users`
 
-#pins
+# pins
+
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`     | integer | not null, primary key |
@@ -33,7 +35,8 @@
 | `updated_at` | datetime | not null |
 * `user_id` references `users`
 
-#follows
+# follows
+
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`     | integer | not null, primary key |
@@ -44,7 +47,8 @@
 * `follower_id` references `users`
 * `followed_id` references `users`
 
-#pinnings 
+# pinnings 
+
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`     | integer | not null, primary key |
