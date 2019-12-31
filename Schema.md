@@ -56,3 +56,5 @@
 | `user_id` | integer     |  not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* `pin_id` references `pins`
+* `user_id` references `users`
