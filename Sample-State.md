@@ -1,4 +1,4 @@
-{
+`{
   entities: {
     boards: {
       1: {
@@ -106,4 +106,4 @@
     boardForm: ["Title cannot be blank"],
   },
   session: { currentUserId: 25 }
-}
+}`
