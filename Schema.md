@@ -47,6 +47,18 @@
 * `follower_id` references `users`
 * `followed_id` references `users`
 
+# board follows
+
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| -----:|
+| `id`     | integer | not null, primary key |
+| `follower_id`      | integer     |  not null, indexed, foreign key |
+| `board_id` | integer     |  not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* `follower_id` references `users`
+* `board_id` references `boards`
+
 # pinnings 
 
 | Column Name        | Data Type           | Details  |
