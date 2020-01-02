@@ -65,8 +65,8 @@
 | ------------- |:-------------:| -----:|
 | `id`     | integer | not null, primary key |
 | `pin_id`      | integer      |   not null, indexed, foreign key |
-| `user_id` | integer     |  not null, indexed, foreign key |
+| `board_id` | integer     |  not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `pin_id` references `pins`
-* `user_id` references `users`
+* `board_id` references `boards`
