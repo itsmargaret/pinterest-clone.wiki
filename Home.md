@@ -2,6 +2,8 @@ Welcome to the pinterest-clone wiki!
 
 # Design Documents
 
+[Pinterest-Clone Live](#)
+
 * MVP List
 * [Schema](https://github.com/itsmargaret/pinterest-clone/wiki/Schema)
 * [Sample State](https://github.com/itsmargaret/pinterest-clone/wiki/Sample-State)
