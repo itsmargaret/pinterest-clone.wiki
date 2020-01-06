@@ -9,23 +9,23 @@ Our components are organized as follows:
 The following routes, defined in App, will render components between NavBar and Footer.
 
 * `/`
-* * `Splash`
-* * * `Login`
-* * * `Signup`
-* * * `PinIndex`
-* * * * `PinIndexItem`
+  * `Splash`
+    * `Login`
+    * `Signup`
+    * `PinIndex`
+      * `PinIndexItem`
 * `/:userId`
-* * `ProfileComponent`
-* * `PinIndex`
-* * * `PinIndexItem`
+  * `ProfileComponent`
+  * `PinIndex`
+    * `PinIndexItem`
 * `/:userId/boards`
-* * `BoardIndex`
-* * * `BoardIndexItem`
+  * `BoardIndex`
+  * `BoardIndexItem`
 * `/pin-builder`
-* * `PinForm`
+  * `PinForm`
 * `/pin/:pinId`
-* * `PinShow`
-* * * `EditPinForm`
+  * `PinShow`
+  * `EditPinForm`
 * `/board/:boardId`
-* * `BoardShow`
-* * * `EditBoardForm`
+  * `BoardShow`
+  * `EditBoardForm`
