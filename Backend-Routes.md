@@ -6,7 +6,7 @@
 
 ## users
 
-* `GET /api/users - returns the user information of displayed pin or board`
+* `GET /api/users/:id - returns the user information of displayed pin or board`
 * `POST /api/users - sign up`
 
 ## session
