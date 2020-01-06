@@ -7,5 +7,5 @@ Welcome to the pinterest-clone wiki!
 * [MVP List](https://github.com/itsmargaret/pinterest-clone/wiki/MVP-List)
 * [Schema](https://github.com/itsmargaret/pinterest-clone/wiki/Schema)
 * [Sample State](https://github.com/itsmargaret/pinterest-clone/wiki/Sample-State)
-* Frontend routes and components
+* [Frontend routes and components](https://github.com/itsmargaret/pinterest-clone/wiki/Frontend-Routes)
 * Backend routes
