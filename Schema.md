@@ -28,7 +28,6 @@
 | `id`     | integer | not null, primary key |
 | `title`      | string      |   not null |
 | `url` | string      |  not null |
-| `image_url` | string      |   not null |
 | `description` | text      |    |
 | `author_id` | integer      |  not null, indexed, foreign key |
 | `created_at` | datetime | not null |
