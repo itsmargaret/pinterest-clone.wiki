@@ -18,16 +18,15 @@ Pinterest-clone, a Pinterest clone, is a social media application that allows us
 
 # 4. Follows
 
-* Logged in users can follow boards, other users, or topics
+* Logged in users can follow boards or other users
 * Follower and following counts are displayed on a user's profile page
 
 # 5. Profile
 
-* Users have a public profile of their own pins, boards, and followed topics
-* Users may only see their own boards marked as private
+* Users have a public profile of their own pins and boards
 
 # 6. Discover feed on home page
 
-* Users can browse suggested pins based on followed topics
+* Users can browse suggested pins
 
 # 7. Production README
