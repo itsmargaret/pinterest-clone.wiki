@@ -2,7 +2,7 @@ Welcome to the pinterest-clone wiki!
 
 # Design Documents
 
-[Pinterest-Clone Live](#)
+[Pinterest-Clone Live](https://pinterest-aa.herokuapp.com/)
 
 * [MVP List](https://github.com/itsmargaret/pinterest-clone/wiki/MVP-List)
 * [Schema](https://github.com/itsmargaret/pinterest-clone/wiki/Schema)
