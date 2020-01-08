@@ -24,12 +24,14 @@
       11: {
         id: 11,
         email: "pinnywise@gmail.com",
+        image_url: "https://unsplash.com/photos/rDEOVtE7vOs",
         authoredBoardIds: [1, 3],  
         authoredPinIds: [10, 11]
       },
       25: {
         id: 25,
         email: "pinster@gmail.com",
+        image_url: "https://unsplash.com/photos/nd0AqhGk5ZI",
         authoredBoardIds: [2],
         authoredPinIds: [12]
       }
