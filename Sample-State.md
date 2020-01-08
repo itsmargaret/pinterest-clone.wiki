@@ -1,4 +1,4 @@
-```{
+```js {
   entities: {
     boards: {
       1: {
