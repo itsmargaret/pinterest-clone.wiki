@@ -24,6 +24,7 @@ Pinterest-clone, a Pinterest clone, is a social media application that allows us
 # 5. Profile
 
 * Users have a public profile of their own pins and boards
+* Logged in users can view profiles of other users
 
 # 6. Discover feed on home page
 
